@@ -6,9 +6,9 @@ import kinetiqLogoWhiteCenter from "../../../public/KinetiQ Logo (white center).
 import { SERVICE_PATHS } from "../../lib/service-pages/paths";
 
 const treatmentLinks = [
-  { label: "Muscle Strain Physiotherapy", href: SERVICE_PATHS.muscleStrain },
-  { label: "Sports Physiotherapist", href: SERVICE_PATHS.sports },
-  { label: "Female Physiotherapist", href: SERVICE_PATHS.female },
+  { label: "Physiotherapy for Muscle Strain", href: SERVICE_PATHS.muscleStrain },
+  { label: "Best Sports Physiotherapist in Gurgaon", href: SERVICE_PATHS.sports },
+  { label: "Best Female Physiotherapist in Gurgaon", href: SERVICE_PATHS.female },
 ];
 
 export default function Footer() {

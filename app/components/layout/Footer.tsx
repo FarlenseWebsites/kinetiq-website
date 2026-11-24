@@ -3,6 +3,13 @@ import Image from "next/image";
 import { MapPin, Phone, Mail } from "lucide-react";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa6";
 import kinetiqLogoWhiteCenter from "../../../public/KinetiQ Logo (white center).avif";
+import { SERVICE_PATHS } from "../../lib/service-pages/paths";
+
+const treatmentLinks = [
+  { label: "Muscle Strain Physiotherapy", href: SERVICE_PATHS.muscleStrain },
+  { label: "Sports Physiotherapist", href: SERVICE_PATHS.sports },
+  { label: "Female Physiotherapist", href: SERVICE_PATHS.female },
+];
 
 export default function Footer() {
   return (
@@ -13,7 +20,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-y-12 md:gap-x-10 items-start">
 
           {/* Section 1: Quick Links */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-4 lg:col-span-2">
             <h4 className="text-[#ff914D] text-lg font-medium mb-6">
               Quick Links
             </h4>
@@ -79,9 +86,26 @@ export default function Footer() {
               </Link>
             </div>
           </div>
-
+          {/* Section 2: Treatment */}
+          <div className="md:col-span-8 lg:col-span-3">
+            <h4 className="text-[#ff914D] text-lg font-medium mb-6">
+              Treatment
+            </h4>
+          
+            <nav className="flex flex-col gap-3 md:gap-4 font-light text-[14px] sm:text-[15px]">
+              {treatmentLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="hover:opacity-70 transition-opacity"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
           {/* Section 2: Contact Info */}
-          <div className="md:col-span-5 flex flex-col gap-8 font-light text-[14px] sm:text-[15px] pt-1">
+          <div className="md:col-span-7 lg:col-span-4 flex flex-col gap-8 font-light text-[14px] sm:text-[15px] pt-1">
 
             {/* Address 1 */}
             <div className="flex gap-4">
@@ -143,7 +167,7 @@ export default function Footer() {
           </div>
 
           {/* Section 3: Logo */}
-          <div className="md:col-span-4 flex flex-col items-center text-center md:-ml-8 lg:-ml-16">
+          <div className="md:col-span-5 lg:col-span-3 flex flex-col items-center text-center">
 
             <div className="relative w-full max-w-[260px] sm:max-w-[320px] md:max-w-[380px] lg:max-w-[450px] aspect-[2/1] mb-3">
               <Image

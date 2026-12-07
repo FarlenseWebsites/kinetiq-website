@@ -1,45 +1,51 @@
 import type { ServicePageData } from "./types"
 import { SERVICE_PATHS as P } from "./paths"
 
+const IMG = "/service-pages"
+
 export const muscleStrainPage: ServicePageData = {
   path: P.muscleStrain,
   metaTitle: "Physiotherapy for Muscle Strain in Gurgaon | KinetiQ",
   metaDescription:
     "Get advance physiotherapy for muscle strain in Gurgaon at KinetiQ. Receive personalised treatment, guided exercises and rehabilitation to relieve pain and restore mobility.",
+  keywords: [
+    "physiotherapy for muscle strain",
+    "muscle strain treatment Gurgaon",
+    "pulled muscle treatment Gurgaon",
+    "muscle strain recovery time",
+    "muscle strain grades",
+    "physiotherapy for muscle strain at home",
+  ],
+  ogImage: `${IMG}/og-muscle-strain.jpg`,
   breadcrumb: "Muscle Strain Physiotherapy",
   serviceName: "Physiotherapy for Muscle Strain",
   hero: {
-    label: "Golf Course Road & Sector 65",
-    title: "Physiotherapy for Muscle Strain in Gurgaon",
+    heading: { accent: "Physiotherapy for", text: "Muscle Strain in Gurgaon" },
     intro:
       "Pulled a muscle and it won't settle? We offer physiotherapy for muscle strain at two Gurgaon clinics, with hands-on care and advanced treatment.",
-    image: "/repetitive1.avif",
-    imageAlt: "Physiotherapist treating a muscle strain at KinetiQ Physiotherapy, Gurgaon",
+    image: `${IMG}/muscle-hero.avif`,
+    imageAlt: "Physiotherapist assessing a patient's neck muscles at KinetiQ Physiotherapy, Gurgaon",
+    imagePosition: "22% 40%",
+    theme: "purple",
   },
   sections: [
     {
-      kind: "cards",
+      kind: "intro",
       id: "what-is-muscle-strain",
-      label: "Quick Answer",
-      heading: "What Is a Muscle Strain?",
-      cols: 2,
-      items: [
-        {
-          title: "Definition",
-          body: "A muscle strain is a stretch or tear in the muscle fibres, usually from sudden load or overuse. It causes pain, swelling and weakness. Physiotherapy for muscle strain speeds up healing and lowers your risk of injuring the same muscle again.",
-        },
-        {
-          title: "Typical Muscle Strain Recovery Time",
-          bullets: ["Grade 1: 1 to 3 weeks", "Grade 2: 3 to 8 weeks", "Grade 3: 3 months or more"],
-        },
-      ],
-      note: "Your muscle, your age and how early you start treatment all change these numbers. Starting physiotherapy for muscle strain in the first few days often shortens the recovery time.",
+      heading: { text: "What Is a Muscle Strain?" },
+      body: "A muscle strain is a stretch or tear in the muscle fibres, usually from sudden load or overuse. It causes pain, swelling and weakness. Physiotherapy for muscle strain speeds up healing and lowers your risk of injuring the same muscle again.",
+      image: `${IMG}/muscle-what-is.avif`,
+      imageAlt: "Illustration of muscle strain pain in the upper back and neck",
+      box: {
+        title: "Typical Muscle Strain Recovery Time",
+        bullets: ["Grade 1: 1 to 3 weeks", "Grade 2: 3 to 8 weeks", "Grade 3: 3 months or more"],
+      },
     },
     {
-      kind: "cards",
+      kind: "arches",
       id: "muscle-strain-grades",
-      label: "Grades",
-      heading: "Muscle Strain Grades: Mild, Moderate and Severe",
+      decor: "right",
+      heading: { accent: "Muscle Strain Grades:", text: "Mild, Moderate and Severe" },
       intro: "Grades describe how much of the muscle has torn. Your physio confirms yours at the first visit.",
       items: [
         { title: "Grade 1", body: "You've overstretched the muscle and torn only a few fibres. You can usually walk, but it feels tight and sore." },
@@ -48,10 +54,9 @@ export const muscleStrainPage: ServicePageData = {
       ],
     },
     {
-      kind: "cards",
+      kind: "columns",
       id: "symptoms-and-causes",
-      label: "Symptoms & Causes",
-      heading: "Symptoms and Causes of Muscle Strain",
+      heading: { text: "Symptoms and Causes of Muscle Strain" },
       intro: "A strain rarely feels subtle. Most people notice one or more of these:",
       items: [
         {
@@ -62,88 +67,117 @@ export const muscleStrainPage: ServicePageData = {
           title: "Common causes",
           bullets: ["Sudden load, like sprinting or lifting", "Skipping your warm-up", "Overuse and fatigue"],
         },
-        { title: "Commonly affected muscles", body: "Hamstring, calf, lower back, shoulder and groin." },
+        { title: "Commonly affected muscles", bullets: ["Hamstring", "Calf", "Lower back", "Shoulder", "Groin"] },
       ],
     },
     {
-      kind: "steps",
+      kind: "banner",
+      id: "muscle-strain-banner",
+      image: `${IMG}/muscle-banner.avif`,
+      imageAlt: "Man holding his thigh after a hamstring and calf muscle strain during exercise",
+    },
+    {
+      kind: "iconSteps",
+      tone: "peach",
       id: "treatment-plan",
-      label: "Treatment Plan",
-      heading: "How KinetiQ Physiotherapy Delivers Muscle Strain Treatment",
+      heading: { accent: "How KinetiQ Physiotherapy Delivers", text: "Muscle Strain Treatment" },
       intro: "Our physiotherapy for muscle strain follows four steps. We build every plan around your muscle, your grade and your goals.",
       items: [
-        { title: "Assessment", body: "We grade your strain and work out why it happened." },
-        { title: "Pain and swelling relief", body: "We use practical care and targeted modalities to heal the pain." },
-        { title: "Strength and mobility", body: "We load the muscle gradually, so it gets stronger without a setback." },
+        { title: "Assessment", body: "We grade your strain and work out why it happened.", icon: "target" },
+        { title: "Pain and swelling relief", body: "We use practical care and targeted modalities to heal the pain.", icon: "knee" },
+        { title: "Strength and mobility", body: "We load the muscle gradually, so it gets stronger without a setback.", icon: "muscle" },
         {
           title: "Return to activity",
           body: `We clear you for work or sport and build a plan that keeps the strain from coming back. Athletes can also see our [sports physiotherapist](${P.sports}) team for return-to-play rehab.`,
+          icon: "runner",
         },
       ],
     },
     {
-      kind: "cards",
+      kind: "quad",
+      tone: "dark",
       id: "treatments",
-      label: "Treatments",
-      heading: "Pulled Muscle Treatment: Therapies We Use",
+      heading: { accent: "Pulled Muscle Treatment:", text: "Therapies We Use" },
       intro: "Not every strain needs every therapy. We choose what fits your grade and your goals, and we tell you why.",
-      cols: 4,
       items: [
-        { title: "Shockwave Therapy", body: "Relieves tendon and long-standing pain." },
-        { title: "Class IV Laser Therapy", body: "Reaches deep tissue to support healing." },
-        { title: "Dry Needling", body: "Releases the trigger points that keep a muscle tight." },
-        { title: "Cupping Therapy", body: `Eases tension and supports recovery. Read more about [cupping therapy](${P.cupping}).` },
-      ],
-    },
-    {
-      kind: "cards",
-      id: "when-to-see-a-physio",
-      label: "When to See a Physio",
-      heading: "When to See a Physiotherapist for Muscle Strain",
-      intro: "Mild strains often settle on their own. Book physiotherapy for muscle strain if any of these sound like you.",
-      items: [
-        { title: "Pain beyond a few days", body: "If it hasn't eased after three to five days, book an assessment." },
         {
-          title: "Cannot bear weight or move",
-          body: "Get it checked the same day, before any physiotherapy for muscle strain begins. A complete tear needs urgent review.",
+          title: "Shockwave Therapy",
+          body: "Relieves tendon and long-standing pain.",
+          image: `${IMG}/muscle-shockwave.avif`,
+          imageAlt: "Shockwave therapy applied to a patient's arm",
         },
-        { title: "Repeated strain in the same muscle", body: "Repeat injuries point to a weakness we can find and fix." },
+        {
+          title: "Class IV Laser Therapy",
+          body: "Reaches deep tissue to support healing.",
+          image: `${IMG}/muscle-laser.avif`,
+          imageAlt: "Physiotherapist giving Class IV laser therapy at KinetiQ",
+        },
+        {
+          title: "Dry Needling",
+          body: "Releases the trigger points that keep a muscle tight.",
+          image: `${IMG}/muscle-dry-needling.avif`,
+          imageAlt: "Dry needling treatment on a tight muscle",
+        },
+        {
+          title: "Cupping Therapy",
+          body: `Eases tension and supports recovery. Read more about [cupping therapy](${P.cupping}).`,
+          image: `${IMG}/muscle-cupping.avif`,
+          imageAlt: "Cupping therapy cups placed on a patient's back",
+        },
       ],
     },
     {
-      kind: "cards",
-      id: "prevention",
-      label: "Prevention",
-      heading: "How to Prevent Muscle Strains",
-      intro: "Our physiotherapy for muscle strain includes a prevention routine you can follow at home. Here's what it covers.",
-      cols: 4,
-      items: [
-        { title: "Warm up", body: "Spend five to ten minutes on light movement before you train." },
-        { title: "Build strength", body: "A stronger muscle copes better with sudden load." },
-        { title: "Manage training load", body: "Raise your intensity bit by bit." },
-        { title: "Recover well", body: "Sleep well, drink water and take rest days." },
+      kind: "darkGroup",
+      id: "when-to-see-and-prevention",
+      sections: [
+        {
+          kind: "circles",
+          tone: "lavender",
+          id: "when-to-see-a-physio",
+          heading: { text: "When to See a Physiotherapist", accent: "for Muscle Strain", accentPosition: "after" },
+          intro: "Mild strains often settle on their own. Book physiotherapy for muscle strain if any of these sound like you.",
+          items: [
+            { title: "Pain beyond a few days", body: "If it hasn't eased after three to five days, book an assessment." },
+            {
+              title: "Cannot bear weight or move",
+              body: "Get it checked the same day, before any physiotherapy for muscle strain begins. A complete tear needs urgent review.",
+            },
+            { title: "Repeated strain in the same muscle", body: "Repeat injuries point to a weakness we can find and fix." },
+          ],
+        },
+        {
+          kind: "pillList",
+          id: "prevention",
+          heading: { text: "How to Prevent Muscle Strains" },
+          intro: "Our physiotherapy for muscle strain includes a prevention routine you can follow at home. Here's what it covers.",
+          image: `${IMG}/muscle-prevention.avif`,
+          imageAlt: "Physiotherapist checking a patient's shoulder muscle",
+          items: [
+            { title: "Warm up", body: "Spend five to ten minutes on light movement before you train." },
+            { title: "Build strength", body: "A stronger muscle copes better with sudden load." },
+            { title: "Manage training load", body: "Raise your intensity bit by bit." },
+            { title: "Recover well", body: "Sleep well, drink water and take rest days." },
+          ],
+        },
       ],
     },
     {
       kind: "reviews",
       id: "reviews",
-      label: "Reviews",
-      heading: "What Patients Say About Muscle Strain Physiotherapy at KinetiQ",
+      heading: { text: "What Patients Say About Muscle Strain Physiotherapy at KinetiQ" },
       // TODO: add 3 real Google reviews — section stays hidden while this is empty
       reviews: [],
     },
     {
       kind: "clinics",
       id: "clinics",
-      label: "Visit Us",
-      heading: "Book Muscle Strain Physiotherapy at Our Gurgaon Clinics",
+      heading: { text: "Book Muscle Strain Physiotherapy", accent: "at Our Gurgaon Clinics", accentPosition: "after" },
       intro: "Pick a KinetiQ Physiotherapy clinic that is nearest to your home or office.",
     },
     {
       kind: "faq",
       id: "faq",
-      label: "FAQ",
-      heading: "Frequently Asked Questions About Muscle Strain Physiotherapy",
+      heading: { text: "Frequently Asked Questions About Muscle Strain Physiotherapy" },
       items: [
         {
           q: "How long does a muscle strain take to heal?",

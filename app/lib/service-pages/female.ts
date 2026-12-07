@@ -1,30 +1,40 @@
 import type { ServicePageData } from "./types"
 import { SERVICE_PATHS as P } from "./paths"
 
+const IMG = "/service-pages"
+
 export const femalePage: ServicePageData = {
   path: P.female,
   metaTitle: "Best Female Physiotherapist in Gurgaon | KinetiQ",
   metaDescription:
     "Female physiotherapist in Gurgaon at KinetiQ provides personalised care, injury rehabilitation and tailored exercises to improve mobility, build strength and support recovery.",
+  keywords: [
+    "best female physiotherapist in Gurgaon",
+    "female physiotherapist in Gurgaon",
+    "lady physiotherapist Gurgaon",
+    "women's health physiotherapy Gurgaon",
+    "female physiotherapist at home Gurgaon",
+    "female physiotherapist near me",
+  ],
+  ogImage: `${IMG}/og-female-physiotherapist.jpg`,
   breadcrumb: "Female Physiotherapist",
   serviceName: "Female Physiotherapy and Women's Health Physiotherapy",
   hero: {
-    label: "Golf Course Road & Sector 65",
-    title: "Best Female Physiotherapist in Gurgaon",
+    heading: { text: "Best Female Physiotherapist", accent: "in Gurgaon", accentPosition: "after" },
     intro:
       "Private, comfortable care at KinetiQ Physiotherapy. Our female clinicians help you recover, rebuild and move well at every stage of life.",
-    image: "/women1.avif",
-    imageAlt: "Female physiotherapist with a patient at KinetiQ Physiotherapy, Gurgaon",
+    image: `${IMG}/female-hero.avif`,
+    imageAlt: "Woman doing a guided side stretch with a female physiotherapist at KinetiQ Physiotherapy, Gurgaon",
+    theme: "purple",
   },
   sections: [
     {
-      kind: "cards",
+      kind: "numberPills",
+      tone: "peach",
       id: "why-kinetiq",
-      label: "Why KinetiQ",
-      heading: "Why Women Choose Our Female Physiotherapists in Gurgaon",
+      heading: { accent: "Why Women Choose Our", text: "Female Physiotherapists in Gurgaon" },
       intro:
         "Looking for the best female physiotherapist in Gurgaon? At KinetiQ Physiotherapy, you get a clinician who listens first and treats second.",
-      cols: 4,
       items: [
         { title: "Female physiotherapists", body: "Every session is with a qualified woman who understands your body and your concerns." },
         { title: "Private, comfortable setting", body: "Quiet treatment rooms where you can speak openly and ask anything." },
@@ -33,31 +43,56 @@ export const femalePage: ServicePageData = {
       ],
     },
     {
-      kind: "cards",
+      kind: "photoBands",
       id: "womens-health-conditions",
-      label: "Women's Health",
-      heading: "Women's Health Conditions We Treat",
-      intro: "Our women's physiotherapy covers the problems women ask us about most. See our full [women's health physiotherapy services](/physiotherapy#womens-health-physiotherapy) for more.",
+      heading: { text: "Women's Health Conditions We Treat" },
+      intro:
+        "Our women's physiotherapy covers the problems women ask us about most. See our full [women's health physiotherapy services](/physiotherapy#womens-health-physiotherapy) for more.",
       items: [
-        { title: "Prenatal care", body: "Ease back and hip pain and prepare your body for birth." },
-        { title: "Postnatal recovery", body: "Rebuild core strength safely after delivery." },
-        { title: "Pelvic floor care", body: "Treat leaks, heaviness and pelvic pain." },
+        {
+          title: "Prenatal care",
+          body: "Ease back and hip pain and prepare your body for birth.",
+          image: `${IMG}/female-prenatal.avif`,
+          imageAlt: "Pregnant woman doing a supported stretch with a female physiotherapist",
+        },
+        {
+          title: "Postnatal recovery",
+          body: "Rebuild core strength safely after delivery.",
+          image: `${IMG}/female-postnatal.avif`,
+          imageAlt: "Physiotherapist guiding a woman through a core plank exercise",
+        },
+        {
+          title: "Pelvic floor care",
+          body: "Treat leaks, heaviness and pelvic pain.",
+          image: `${IMG}/female-pelvic-floor.avif`,
+          imageAlt: "Female physiotherapist doing a hip and pelvic mobility treatment",
+        },
         {
           title: "Back and neck pain",
           body: `Relief from desk posture, lifting and daily strain. A pulled muscle? Read about our [muscle strain physiotherapy](${P.muscleStrain}).`,
+          image: `${IMG}/female-back-neck.avif`,
+          imageAlt: "Physiotherapist treating a patient's neck at KinetiQ Physiotherapy",
         },
-        { title: "Post C-section rehab", body: "Restore scar mobility and core control at the right pace." },
-        { title: "Menopause and bone health", body: "Build strength to protect your bones and joints." },
+        {
+          title: "Post C-section rehab",
+          body: "Restore scar mobility and core control at the right pace.",
+          image: `${IMG}/female-c-section.avif`,
+          imageAlt: "Woman doing a core exercise with a gym ball after a C-section",
+        },
+        {
+          title: "Menopause and bone health",
+          body: "Build strength to protect your bones and joints.",
+          image: `${IMG}/female-menopause.avif`,
+          imageAlt: "Female physiotherapist guiding an older woman through an arm exercise at home",
+        },
       ],
     },
     {
-      kind: "cards",
+      kind: "chevrons",
       id: "life-stages",
-      label: "Life Stages",
-      heading: "Physiotherapy for Women at Every Stage of Life",
+      heading: { text: "Physiotherapy for Women", accent: "at Every Stage of Life", accentPosition: "after" },
       intro:
         "Your body changes over the years, and your care should change with it. The best female physiotherapist in Gurgaon adjusts your plan as your life shifts.",
-      cols: 4,
       items: [
         { title: "Teens", body: "Posture, growing pains and sports injuries." },
         { title: "Pregnancy", body: "Safe movement and pain relief through each trimester." },
@@ -66,52 +101,49 @@ export const femalePage: ServicePageData = {
       ],
     },
     {
-      kind: "steps",
+      kind: "iconSteps",
+      tone: "lavender",
       id: "first-visit",
-      label: "Your First Visit",
-      heading: "What to Expect at Your First Visit",
+      heading: { text: "What to Expect at Your First Visit" },
       intro: "New to physiotherapy? Here is how your first visit with the best female physiotherapist in Gurgaon works.",
       items: [
-        { title: "Book with a female physiotherapist", body: "Choose a clinic or a home visit." },
-        { title: "Private assessment", body: "We talk through your history, your symptoms and your goals." },
-        { title: "Personal plan", body: "We explain it in plain words, so you know what happens next." },
+        { title: "Book with a female physiotherapist", body: "Choose a clinic or a home visit.", icon: "calendar" },
+        { title: "Private assessment", body: "We talk through your history, your symptoms and your goals.", icon: "doctor" },
+        { title: "Personal plan", body: "We explain it in plain words, so you know what happens next.", icon: "plan" },
         {
           title: "Treatment and follow-up",
           body: `We track your progress and adjust as you improve. Some plans include [cupping therapy](${P.cupping}) to ease muscle tension.`,
+          icon: "medicine",
         },
       ],
     },
     {
       kind: "team",
       id: "our-team",
-      label: "Our Team",
-      heading: "Meet Our Female Physiotherapists",
+      heading: { text: "Meet Our Female Physiotherapists" },
       intro:
         "Our team brings training, patience and real experience to every session. Meet the clinicians behind the best female physiotherapist in Gurgaon experience.",
       // TODO: add real names — hidden while empty
       members: [],
     },
     {
-      kind: "cards",
+      kind: "circles",
+      tone: "purple",
+      centerLogo: true,
       id: "home-visits",
-      label: "Home Visits",
-      heading: "Female Physiotherapist at Home in Gurgaon",
-      intro: "Travelling is hard after delivery, surgery or when you're in pain. Our [home visit physiotherapy](/kinetiqSessions#home-visits) brings the care of the best female physiotherapist in Gurgaon to your door.",
-      cols: 2,
+      heading: { text: "Female Physiotherapist at Home in Gurgaon" },
+      intro:
+        "Travelling is hard after delivery, surgery or when you're in pain. Our [home visit physiotherapy](/kinetiqSessions#home-visits) brings the care of the best female physiotherapist in Gurgaon to your door.",
       items: [
         // TODO: replace with the real list of sectors covered
         { title: "Areas covered", body: "Selected Gurgaon sectors. Share your sector when you book and we'll confirm availability." },
-        {
-          title: "How to book",
-          body: "Call or WhatsApp us, or use our [contact page](/contact/). Tell us your sector and a time that suits you.",
-        },
+        { title: "How to book", body: "Call or WhatsApp us, or use our [contact page](/contact/). Tell us your sector and a time that suits you." },
       ],
     },
     {
       kind: "reviews",
       id: "reviews",
-      label: "Reviews",
-      heading: "What Patients Say About Our Female Physiotherapists",
+      heading: { text: "What Patients Say About Our Female Physiotherapists" },
       intro:
         "Don't take our word for it. Here is what women say about the best female physiotherapist in Gurgaon experience at KinetiQ Physiotherapy.",
       // TODO: add 3 real Google reviews — hidden while empty
@@ -120,16 +152,14 @@ export const femalePage: ServicePageData = {
     {
       kind: "clinics",
       id: "clinics",
-      label: "Visit Us",
-      heading: "Visit Our Clinics for Women's Physiotherapy in Gurgaon",
+      heading: { accent: "Visit Our Clinics for", text: "Women's Physiotherapy in Gurgaon" },
       intro:
         "Searching for a female physiotherapist near me? Visit either KinetiQ Physiotherapy clinic and ask for the best female physiotherapist in Gurgaon for your needs.",
     },
     {
       kind: "faq",
       id: "faq",
-      label: "FAQ",
-      heading: "Frequently Asked Questions About Female Physiotherapists in Gurgaon",
+      heading: { text: "Frequently Asked Questions About Female Physiotherapists in Gurgaon" },
       items: [
         {
           q: "Do you have a lady physiotherapist in Gurgaon?",

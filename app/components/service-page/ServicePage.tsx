@@ -89,7 +89,9 @@ function SectionHead({ heading, intro, onDark = false, as: Tag = "h2" }: { headi
     <div className="mb-10 max-w-4xl">
       <Tag className={`font-medium leading-tight ${onDark ? "text-white" : "text-[#67618C]"} text-[clamp(1.75rem,3.6vw,2.6rem)]`}>
         {!after && accent}
+        {!after && accent && " "}
         <span className="block">{heading.text}</span>
+        {after && accent && " "}
         {after && accent}
       </Tag>
       {intro && (
@@ -590,8 +592,8 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
               <h1 className="font-medium leading-[1.2] text-[#67618C]">
                 {data.hero.heading.accent && data.hero.heading.accentPosition !== "after" && (
                   <span className="block text-[clamp(1.5rem,3.2vw,2.1rem)] font-normal text-[#FF914D]">{data.hero.heading.accent}</span>
-                )}
-                <span className="block text-[clamp(2rem,4.4vw,2.6rem)]">{data.hero.heading.text}</span>
+                )}{" "}
+                <span className="block text-[clamp(2rem,4.4vw,2.6rem)]">{data.hero.heading.text}</span>{" "}
                 {data.hero.heading.accent && data.hero.heading.accentPosition === "after" && (
                   <span className="mt-2 block text-[clamp(1.5rem,3.2vw,2.1rem)] font-normal text-[#FF914D]">{data.hero.heading.accent}</span>
                 )}

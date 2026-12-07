@@ -346,8 +346,8 @@ function Block({ section, onDark = false }: { section: Section; onDark?: boolean
     /* Full-width photo strip */
     case "banner":
       return (
-        <div id={section.id} className="relative h-56 w-full border-t-[14px] border-[#FF914D] sm:h-80 lg:h-[440px]">
-          <Image src={section.image} alt={section.imageAlt} fill sizes="100vw" className="object-cover" />
+        <div id={section.id} className="relative aspect-video max-h-[620px] w-full border-t-[14px] border-[#FF914D]">
+          <Image src={section.image} alt={section.imageAlt} fill sizes="100vw" className="object-cover object-[50%_20%]" />
         </div>
       )
 

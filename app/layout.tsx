@@ -8,8 +8,7 @@ import Footer from "./components/layout/Footer";
 import FlowbiteInit from "./components/layout/FlowbiteInit";
 import Link from "next/link";
 import { FaWhatsapp } from "react-icons/fa6";
-import JsonLd from "./components/seo/JsonLd";
-import { siteSchema } from "./lib/schema";
+import SiteJsonLd from "./components/seo/SiteJsonLd";
 import { SITE_URL } from "./lib/site";
 
 const inter = Inter({
@@ -54,7 +53,7 @@ export default function RootLayout({
       className={`${inter.variable} scroll-smooth`}
     >
       <body className="min-h-screen overflow-x-hidden bg-[#F8F8FA] text-[#2F295C] antialiased">
-                <JsonLd data={siteSchema} />
+                <SiteJsonLd />
                        <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-32WDMC4B11"
           strategy="afterInteractive"

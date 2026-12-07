@@ -1,7 +1,5 @@
 import type { Metadata } from "next"
-import JsonLd from "../seo/JsonLd"
 import ServicePage from "./ServicePage"
-import { buildServicePageSchema } from "../../lib/schema"
 import { headingText, type ServicePageData } from "../../lib/service-pages/types"
 
 // Helpers so each app/<slug>/page.tsx stays 5 lines long.
@@ -37,21 +35,5 @@ export function serviceMetadata(d: ServicePageData): Metadata {
 }
 
 export function ServiceRoute({ data }: { data: ServicePageData }) {
-  const faqs = data.sections.flatMap((s) => (s.kind === "faq" ? s.items : []))
-  return (
-    <>
-      <JsonLd
-        data={buildServicePageSchema({
-          path: data.path,
-          metaTitle: data.metaTitle,
-          metaDescription: data.metaDescription,
-          breadcrumb: data.breadcrumb,
-          serviceName: data.serviceName,
-          heroImage: data.ogImage,
-          faqs,
-        })}
-      />
-      <ServicePage data={data} />
-    </>
-  )
+  return <ServicePage data={data} />
 }
